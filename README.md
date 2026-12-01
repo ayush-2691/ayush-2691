@@ -8,12 +8,13 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Building a Foundation in Cybersecurity.
-- 🌱 Exploring security concepts, networking, and system vulnerabilities.
-- 💻 Interested in understanding how systems work and how to secure them.
-- 🚀 Constantly learning and improving my technical skills.
-- 🎯 Working towards becoming a cybersecurity professional.
+- ### About Me
 
+- 🛡️ Focused on Cybersecurity and Information Security.
+- 🌐 Exploring Network Security, Ethical Hacking, and Vulnerability Assessment.
+- ⚙️ Interested in System Security, Linux, and Web Application Security.
+- 🔍 Understanding security threats, identifying vulnerabilities, and exploring solutions.
+- 💻 Developing practical technical skills through continuous learning and hands-on exploration.
 ---
 
 ### 🛠️ Technologies & Tools
